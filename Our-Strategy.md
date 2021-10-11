@@ -1,12 +1,12 @@
 ### Complexity and variance
 * Ashby’s Law of Requisite Variety
-* Increasing variety increases adaptive capacity
-* Increasing variety exposes novel niches
-* Increasing variety increases potential network effects
+ * Increasing variety increases adaptive capacity
+ * Increasing variety exposes novel niches
+ * Increasing variety increases potential network effects
 * Complexity => Clarity => Simplicity
 * Decentralising responsibility decreases fragility
 * The Immanent Metaphysics and The Effective Choice afford robust ethical tools for navigating complexity
-* https://mflb.com/wb_web_2/upmp_top.htm
+ * https://mflb.com/wb_web_2/upmp_top.htm
 
 ### Who focuses on XRFoundation?
 Dedicated team - Josh, Gheric, Shaw, Kyle, N8bit
