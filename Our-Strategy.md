@@ -1,6 +1,9 @@
 ### Complexity and variance
+
 Ashby’s Law of Requisite Variety
+
 Increasing variety increases adaptive capacity
+
 Increasing variety exposes novel niches
 Increasing variety increases potential network effects
 Complexity => Clarity => Simplicity
