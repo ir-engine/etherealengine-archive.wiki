@@ -13,7 +13,7 @@ You don't need to use Docker, but it will make your life much easier.
 You can get it [here](https://docs.docker.com/).
 If you don't wish to use Docker, you will need to setup mariadb and redis on your machine. You can find credentials in `xrengine/scripts/docker-compose.yml`
 
-### Mediasoup is powerful, but not your friend
+### Mediasoup is a powerful beast you must tame
 The vast majority of people get stuck on the mediasoup installation because it requires C++ source code to be compiled on your machine, which requires node-gyp and python and other dependencies.
 
 *It is extremely important that you refer to these instructions before continuing*
