@@ -5,7 +5,9 @@
 > > Increasing variety increases potential network effects
 
 > Complexity => Clarity => Simplicity
+
 > Decentralising responsibility decreases fragility
+
 > The Immanent Metaphysics and The Effective Choice afford robust ethical tools for navigating complexity
 > > https://mflb.com/wb_web_2/upmp_top.htm
 
