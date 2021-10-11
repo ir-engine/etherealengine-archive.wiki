@@ -1,3 +1,7 @@
+### Browser Debug
+
+```p key``` debug colliders view
+
 ### Invalid Certificate errors in local environment
 
 As of this writing, the cert provided in the xrengine package for local use
