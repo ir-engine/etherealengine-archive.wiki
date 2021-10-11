@@ -1,7 +1,7 @@
-How do we empower people to be self-sovereign?
-How do we help people find their people?
-How do we handle money openly and transparently?
-How do we pay people what they feel they deserve?
+* How do we empower people to be self-sovereign?
+* How do we help people find their people?
+* How do we handle money openly and transparently?
+* How do we pay people what they feel they deserve?
 
 ### Shifts in consciousness 
 * Scarcity -> Abundance
