@@ -32,9 +32,10 @@ What is the best path for XR Foundation to grow without losing integrity?
 How do we treat those outside of our organization?
 
 ### The Future
-	How do we see money working in the future?
-	How can we empower UBI / UBN & decentralization of tech & supply chains?
-	What do cities look like?
-	Where do we all want to live?
-	What does it mean to work or have a job?
-	What role do humans play in an age of automation and AI? 
+How do we see money working in the future?
+How can we empower UBI / UBN & decentralization of tech & supply chains?
+What do cities look like?
+Where do we all want to live?
+What does it mean to work or have a job?
+What role do humans play in an age of automation and AI? 
+What is the practical interface for the Internet of Things (IoT), the Internet of Intelligence (IoI), and the Internet of Automation (IoA)?
