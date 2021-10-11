@@ -5,7 +5,4 @@ You can see the docs for a running XREngine instance locally at:
 https://localhost:3030/openapi
 ```
 
-Or on our dev cluster at:
-```
-https://api-dev.theoverlay.io/openapi/
-```
+Or on our [dev cluster](https://api-dev.theoverlay.io/openapi)
