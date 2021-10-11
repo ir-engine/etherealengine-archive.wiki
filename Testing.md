@@ -11,3 +11,19 @@ Individual files can be tested via `npx jest ./tests/file.test.js`.
 ## Linting
 
 `npm run lint`
+
+## SMTP Testing
+
+https://mailtrap.io/inboxes
+
+add credentials in ```packages/server/.env```
+```dotenv
+SMTP_HOST=smtp.mailtrap.io
+SMTP_PORT=2525
+SMTP_USER=<mailtrap-user>
+SMTP_PASS=<mailtrap-password>
+```
+
+## Browser Debug
+
+```p key``` debug colliders view
