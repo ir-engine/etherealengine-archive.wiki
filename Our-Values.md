@@ -3,7 +3,7 @@ How do we help people find their people?
 How do we handle money openly and transparently?
 How do we pay people what they feel they deserve?
 
-Shifts in consciousness 
+###Shifts in consciousness 
 Scarcity -> Abundance
 Rivalry -> Anti-rivalry
 Skepticism -> Hope
@@ -12,7 +12,7 @@ Subjection -> Self-sovereignty
 Working for each other -> Working with each other
 Win-lose -> omni-win
 
-What are our values?
+### What are our values?
 	Care & clarity around choice making
 	Virtual globalisation & physical localisation
 	Reprogramming socio-cultural consciousness and all systemic biases therein
