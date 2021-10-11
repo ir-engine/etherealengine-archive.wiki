@@ -1,0 +1,1 @@
+Our API reference is auto-generated from the tsdoc comments in the codebase. The docs package publishes [here](https://xrfoundation.github.io/xrengine-docs/docs)
