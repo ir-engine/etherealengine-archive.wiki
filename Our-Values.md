@@ -5,9 +5,9 @@
 
 ### Shifts in consciousness 
 * Scarcity -> Abundance
-* Rivalry -> Anti-rivalry
 * Skepticism -> Hope
-* Fragility -> Resiliency
+* Rivalry -> Anti-rivalry
+* Fragility -> Anti-fragility
 * Subjection -> Self-sovereignty
 * Working for each other -> Working with each other
 * Win-lose -> omni-win
