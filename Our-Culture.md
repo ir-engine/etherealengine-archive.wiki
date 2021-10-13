@@ -14,6 +14,7 @@
 * How do we keep what we’re building incentivized toward good, and not evil?
 
 ### Transition B
+* https://gameb.wiki/
 * How can what we’re building benefit those in intentional communities / smart cities / Proto Bs etc?
 * How do we build a sustainable value loop while offering completely free, open technology?
 * How do we navigate building effective and ethical digital social technologies?
