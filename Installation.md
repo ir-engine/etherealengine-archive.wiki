@@ -105,7 +105,7 @@ This will open the mariaDB and SQL scripts on the docker and will start the serv
 Note : Make sure you are on Node >= 16 and have docker running. 
 ```
 
-Troubleshooting Mac : 
+### Troubleshooting Mac 
 
 * If you find issues on your terminal that says that access-denied for user 'server@localhost' then you can use this command 
 
