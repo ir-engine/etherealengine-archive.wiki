@@ -7,9 +7,9 @@ To move around the viewport in XREngine you will use the the following keys to m
 * `A` Key will move your camera left
 * `D` Key will move your camera right
 
-Click and hold the `right mouse` button then press the `W` `A` `S` or `D` keys to move freely in 3D space.
-Click and hold the `left mouse` button then drag to orbit around your current point in 3D space.
-Press and hold the `left shift` key in addition to the `W` `A` `S` or `D` to move faster.
+* Click and hold the `right mouse` button then press the `W` `A` `S` or `D` keys to move freely in 3D space.
+* Click and hold the `left mouse` button then drag to orbit around your current point in 3D space.
+* Press and hold the `left shift` key in addition to the `W` `A` `S` or `D` to move faster.
 
 ### Creating your Scene for XREngine in Blender
 
