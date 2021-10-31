@@ -9,3 +9,6 @@ Projects exist in the /packages/projects/projects folder of the XREngine repo, w
 
 ### Future Work
 Projects are currently considered to still be a work in progress. More functionality, integration, tooling and design is necessary to make this a great experience.
+
+### Technical Workflow
+https://www.figma.com/file/PXqyTzbqHLRjn5BGIjnJmA/Project-API?node-id=0%3A1
