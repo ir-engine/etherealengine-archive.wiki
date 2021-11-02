@@ -6,7 +6,8 @@
 - mocha, puppeteer
 
 ### Back end
-- Feathersjs
+- Node 16
+- Feathers.js
 - Sequelize
 - SocketIO
 
@@ -21,3 +22,4 @@
 - PhysX
 - Mediasoup WebRTC
 - yuka.js
+- GLTF support + various extensions
