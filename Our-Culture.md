@@ -1,3 +1,7 @@
+### TODO:
+We had a meeting to try to answer what out culture is, and we realized that we needed to start with the questions. This is a list of questions that we have considered and discussed, but have not answered.
+The ideal solution seems to be to create a form where we can capture these ideas from everyone in the group who has ideas about various areas, then summarize down into something the group can agree on, or at least agree to disagree on.
+
 ### Stories
 * Why do stories matter?
 * 	How do stories change the world?
