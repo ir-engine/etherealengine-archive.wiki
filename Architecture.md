@@ -11,13 +11,13 @@
 - SocketIO
 
 ### Front end
-- ReactJS
-- Hookstate
+- react.js
+- hookstate.js
 
 ### Engine
-- threejs
-- ethereal
+- three.js
+- ethereal.js
 - bitecs
 - PhysX
 - Mediasoup WebRTC
-- yuka
+- yuka.js
