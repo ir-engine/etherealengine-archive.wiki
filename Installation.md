@@ -5,8 +5,9 @@ Getting up and running requires just a few steps, but this can be tricky, depend
 ### First, clone the repository
 `git clone https://github.com/XRFoundation/XREngine`
 
-### make sure you are on Node 16 or above
+### Ensure you are on Node 16 or above
 You **must** have Node 16 or above installed.
+NVM can be a useful tool for this https://github.com/nvm-sh/nvm
 
 Before running the engine, please check `node --version`
 If you are using a node version below 16, please update or nothing will work. You will know you are having issues if you try to install at root and are getting dependency errors.
