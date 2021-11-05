@@ -2,7 +2,10 @@ Getting up and running requires just a few steps, but this can be tricky, depend
 
 # All environments
 
-### First, make sure you are on Node 16 or above
+### First, clone the repository
+`git clone https://github.com/XRFoundation/XREngine`
+
+### make sure you are on Node 16 or above
 You **must** have Node 16 or above installed.
 
 Before running the engine, please check `node --version`
