@@ -70,7 +70,7 @@ for example:``` C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\MS
 
 11. Rerun npm command to install dependencies to install newly added mediasoup and mediasoup-client dependencies.
 
-12. If error persists then check for typos in evironment variables.
+12. If error persists then check for typos in environment variables.
 
 13. If you are on Windows, you can use docker-compose to start the scripts/docker-compose.yml file, or install mariadb and copy the login/pass and database name from docker-compose or .env.local -- you will need to create the database with the matching name, but you do not need to populate it
 
@@ -79,6 +79,9 @@ for example:``` C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\MS
 ```
     docker container start xrengine_db
 ```
+
+15. Check your WSL Config for any incorrect networking settings. 
+https://docs.microsoft.com/en-us/windows/wsl/wsl-config#network
 
 ### Installing on a Mac 
 
