@@ -249,6 +249,3 @@ Method 2:
 3. Suggested: beekeeperstudio.io
 
 Test user Admin privileges by going to `/admin`
-
-## Editor System
-The default XREngine installation includes an editor derived from Mozilla Spoke, located at the `/editor` route. You can create scenes and save them, then create locations which point to those scenes. These scenes will then appear at the `/location/[locationName]` route.
