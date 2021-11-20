@@ -10,15 +10,13 @@ When submitting a PR, please follow the following.
 
 5. When a draft is ready for review, keep it as a draft PR and request reviews. If changes are requested, please make these changes and request a review again.
 
-6. When the draft PR is considered finished, please check the github actions to ensure all checks pass
+6. When the draft PR is considered finished, please convert it to an open PR and ensure all checks pass
   * Check that the linter passes with `npm run lint`
   * Check that all tests pass with `npm run test:packages`
   * Check that the docker build process passes with `npm run build-client`
   * You can run all of these checks together with `npm run check`
 
-7. When all checks pass, convert the draft PR to an open PR and wait for it to be merged.
-
-8. When merging a PR, please squash the commits
+7. When merging a PR, please squash the commits
 
 Thank you for your contributing :)
 
