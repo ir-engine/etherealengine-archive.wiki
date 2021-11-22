@@ -91,8 +91,13 @@ https://docs.microsoft.com/en-us/windows/wsl/wsl-config#network
    npm install
 ```
 
-Or if you are on a M1 based mac then run 
+Or if you are on a M1 based Mac
 
+(Recommended)
+1) Duplicate the Terminal app, and configure it to run in Rosetta 
+2) Run `npm install` in Rosetta Terminal
+
+(Not recommended) 
 ```
    yarn install
 ```
