@@ -7,14 +7,19 @@ Functions should not rely on external state where possible, such as mutating var
 ### Provide function-specific extensibility by introducing module exporters
 
 ```ts
+// CustomMathUtil.ts
+// modules files must be named identitcally to their module, while lone function files must be named identically to the function they export
+
 const addOne = (i: number) => {
   return i++
 }
 
+// functions must be camelCase
 const subtractOne = (i: number) => {
   return i--
 }
 
+// modules must be CapitalCase
 export const CustomMathUtil = {
   addOne,
   subOne
