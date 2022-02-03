@@ -119,7 +119,6 @@ becomes...
 export const userServiceFindActionFriends = async (user: User, params: Params) => {
   const skip = $skip ? $skip : 0
   const limit = $limit ? $limit : 10
-  delete query.search
   delete params.query.action
   const loggedInUser = extractLoggedInUserFromParams(params)
   const userResult = await (user.app.service('user') as any).Model.findAndCountAll({
@@ -162,7 +161,8 @@ export class User extends Service {
   async find(params: Params): Promise<any> {
     if (!params.query) params.query = {}
     const { action, $skip, $limit, search, ...query } = params.query!
-
+    delete query.search
+  
     if (action === 'friends') {
       return userServiceFindActionFriends(this, params)
     } else if (action === 'layer-users') {
