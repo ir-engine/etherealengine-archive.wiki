@@ -11,7 +11,7 @@ const addOne = (i: number) => {
 }
 
 const subtractOne = (i: number) => {
-  return i–
+  return i--
 }
 
 export const CustomMathUtil = {
