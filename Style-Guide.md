@@ -105,7 +105,7 @@ import { CustomMathUtil } from './CustomMathUtil'
 const { addOne } = CustomMathUtil
 
 function addTwo (number) {
-  addOne(1)
+  return addOne(addOne(number))
 }
 ```
 
@@ -115,7 +115,7 @@ import { CustomMathUtil } from './CustomMathUtil'
 
 function addTwo (number) {
   const { addOne } = CustomMathUtil
-  addOne(1)
+  return addOne(addOne(number))
 }
 ```
 
