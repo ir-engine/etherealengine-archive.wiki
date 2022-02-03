@@ -4,6 +4,8 @@ In all cases. it is best to write lots of small functions, rather than large fun
 
 Functions should not rely on external state where possible, such as mutating variables outside of the function's scope (see [Pure vs Impure Functions](https://www.freecodecamp.org/news/pure-function-vs-impure-function/)). The exception is when a function's purpose is to mutate state, such as a FLUX pattern receiver, a database mutation, or ECS interaction.
 
+Functions should have clear and readable names, to aid ease of understanding. It is perfectly fine for these to be verbose, the module export can have shortened names if they are unreasonably long.
+
 ### Provide function-specific extensibility by introducing module exporters
 
 ```ts
