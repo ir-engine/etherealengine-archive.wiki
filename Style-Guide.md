@@ -94,7 +94,32 @@ export const CustomMathUtil = {
 }
 ```
 
-Testing
+### Importing
+
+When importing, it is important not to deconstruct these modules outside of the scope they are being used in, as the references will be kept, and if they have since been overridden, there will be a mismatch in functionality.
+
+Bad
+```ts
+import { CustomMathUtil } from './CustomMathUtil'
+
+const { addOne } = CustomMathUtil
+
+function addTwo (number) {
+  addOne(1)
+}
+```
+
+Good
+```ts
+import { CustomMathUtil } from './CustomMathUtil'
+
+function addTwo (number) {
+  const { addOne } = CustomMathUtil
+  addOne(1)
+}
+```
+
+### Writing tests
 
 ```ts
 describe('CustomMathUtil', () => {
