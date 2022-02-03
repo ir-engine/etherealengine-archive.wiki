@@ -23,20 +23,20 @@ export const CustomMathUtil = {
 Testing
 
 ```ts
-describe(‘CustomMathUtil’, () => {
+describe('CustomMathUtil', () => {
 
 
-  describe(‘addOne’, () => {
+  describe('addOne', () => {
     
     // first test case
-    it(‘should add one’, () => {
+    it('should add one', () => {
 
       assert.equal(addOne(1), 2)
 
     })
 
     // second test case
-    it(‘should return NaN to non-number’, () => {
+    it('should return NaN to non-number', () => {
 
       assert.equal(addOne(undefined!), NaN)
 
