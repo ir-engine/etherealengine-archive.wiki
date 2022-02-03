@@ -1,3 +1,69 @@
+## Refactoring for Efficiency and Elegance
+
+### Redundant getters
+
+Most functions that deal with components are retrieving access to them via `getComponent` in the beginning of the function definition:
+
+```ts
+const halfMyComponentValue = (entity: Entity) => {
+  const myComponent = getComponent(entity, MyComponent)
+  myComponent.value /= 2
+}
+
+const quarterMyComponentValue = (entity: Entity) => {
+  const myComponent = getComponent(entity, MyComponent)
+  myComponent.value /= 4
+}
+```
+
+However, most of these functions are being used in a context where the components have already been retrieved, or will need retrieved again in a following function, thus creating a lot of redundant `getComponent` calls:
+
+```ts
+const MySystem = (world) => {
+  const entities = query(world)
+  for (const entity of entities) {
+    const myComponent = getComponent(entity, MyComponent)
+
+    myComponent.value += 100
+    
+    halfMyComponentValue(entity)
+    
+    quarterMyComponentValue(entity)
+  }
+}
+```
+
+This potentially may have a significant impact on performance by inducing more lookups than are necessary. Instead, `getComponent` should be called once per entity iteration in a system, the reference of which can then be passed into respective function calls.
+
+```ts
+const halfMyComponentValue = (myComponent) => {
+  myComponent.value /= 2
+}
+
+const quarterMyComponentValue = (myComponent) => {
+  myComponent.value /= 4
+}
+
+const MySystem = (world) => {
+  const entities = query(world)
+  for (const entity of entities) {
+    const myComponent = getComponent(entity, MyComponent)
+
+    myComponent.value += 100
+    
+    halfMyComponentValue(myComponent)
+    
+    quarterMyComponentValue(myComponent)
+  }
+}
+```
+
+In this example, the number of lookups is reduced `3 * entities.length` times. This also makes the functions more referentially transparent.
+
+### Referential Transparency
+
+Most functions in the codebase do not exhibit [referential transparency](https://medium.com/@olxc/referential-transparency-93352c2dd713). This can considerably enhance the readability of code, making it easier to work with, especially those who are new to the codebase.
+
 ## Writing Composable, Extensible and Testable Functions
 
 In all cases. it is best to write lots of small functions, rather than large functions or classes. This allows us to easily create test cases for each function. These functions can then be overridden and extended by projects to enable easy modifications to the base functionality. The functional paradigm also enables a data-oriented approach.
