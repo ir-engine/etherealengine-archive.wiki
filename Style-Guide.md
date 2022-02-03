@@ -106,7 +106,10 @@ export class User extends Service {
       const loggedInUser = extractLoggedInUserFromParams(params)
       params.query.instanceId = params.query.instanceId || loggedInUser.instanceId || 'intentionalBadId'
       return super.find(params)
-    }  // ...
+    }  
+    // ...
+  }
+}
 ```
 
 becomes...
@@ -164,6 +167,9 @@ export class User extends Service {
       return userServiceFindActionFriends(this, params)
     } else if (action === 'layer-users') {
       return userServiceFindActionLayerUsers(this, params)
-    } // ...
+    }  
+    // ...
+  }
+}
 ```
 
