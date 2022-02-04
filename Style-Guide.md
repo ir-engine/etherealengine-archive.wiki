@@ -147,8 +147,6 @@ describe('CustomMathUtil', () => {
 })
 ```
 
-An example of these stylings can be found as an initial draft at https://github.com/XRFoundation/XREngine/compare/network-action-receptors-follow-style-guide
-
 ## Example
 
 [user.class.ts](https://github.com/XRFoundation/XREngine/tree/dev/packages/server-core/src/user/user/user.class.ts)
