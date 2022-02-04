@@ -121,6 +121,8 @@ function addTwo (number) {
 
 ### Writing tests
 
+The goal with testing to is to provide a variety of input states to a function, and test that a variety of output states are as expected.
+
 ```ts
 describe('CustomMathUtil', () => {
 
