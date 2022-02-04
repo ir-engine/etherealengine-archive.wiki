@@ -119,10 +119,18 @@ function addTwo (number) {
 }
 ```
 
+### Running Tests
+
+To run all the unit & integration tests across the entire monorepo, use `npm run test` in the root folder. To run 
+
+Individual tests can be run by navigating to the package the specific test is running in (such as `cd packages/engine`) and running `npm run test -- --grep describeHookLabel` where 'describeHookLabel' is the label of a describe hook in a specific test file.
+
 ### Writing tests
 
-The goal with testing to is to provide a variety of input states to a function, and test that a variety of output states are as expected.
-An example of some well-written tests can be found [here](https://github.com/XRFoundation/XREngine/tree/dev/packages/engine/src/networking/functions/NetworkActionReceptors.test.ts) and [here](https://github.com/XRFoundation/XREngine/tree/dev/packages/engine/src/networking/serialization/DataWriter.test.ts)
+The goal with testing to is to provide a variety of input states to a function, and test that a variety of output states are as expected. We define 3 types of tests.
+
+#### Unit tests
+These test individual pieces of functionality, such as isolated functions. Examples of some well-written unit tests can be found [here](https://github.com/XRFoundation/XREngine/tree/dev/packages/engine/src/networking/functions/NetworkActionReceptors.test.ts) and [here](https://github.com/XRFoundation/XREngine/tree/dev/packages/engine/src/networking/serialization/DataWriter.test.ts)
 
 All global state (such as Engine.userId) must be reset before and after as to not affect the tests. This will soon be refactored to not be an issue.
 
@@ -156,6 +164,10 @@ describe('CustomMathUtil', () => {
 
 })
 ```
+
+#### Integration tests
+
+#### End to End tests
 
 ## Example
 
