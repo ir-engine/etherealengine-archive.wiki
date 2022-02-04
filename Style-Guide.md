@@ -122,6 +122,11 @@ function addTwo (number) {
 ### Writing tests
 
 The goal with testing to is to provide a variety of input states to a function, and test that a variety of output states are as expected.
+An example of some well-written tests can be found [here](https://github.com/XRFoundation/XREngine/tree/dev/packages/engine/src/networking/functions/NetworkActionReceptors.test.ts) and [here](https://github.com/XRFoundation/XREngine/tree/dev/packages/engine/src/networking/serialization/DataWriter.test.ts)
+
+All global state (such as Engine.userId) must be reset before and after as to not affect the tests. This will soon be refactored to not be an issue.
+
+An example of the styling for writing tests can be found below. It is important to respect the gap lines as to ensure readable code.
 
 ```ts
 describe('CustomMathUtil', () => {
