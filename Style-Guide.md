@@ -1,6 +1,6 @@
-## Refactoring for Efficiency and Elegance
+# Refactoring for Efficiency and Elegance
 
-### Redundant getters
+## Redundant getters
 
 Most functions that deal with components are retrieving access to them via `getComponent` in the beginning of the function definition:
 
@@ -60,11 +60,11 @@ const MySystem = (world) => {
 
 In this example, the number of lookups is reduced `3 * entities.length` times. This also makes the functions more referentially transparent.
 
-### Referential Transparency
+## Referential Transparency
 
 Most functions in the codebase do not exhibit [referential transparency](https://medium.com/@olxc/referential-transparency-93352c2dd713). This can considerably enhance the readability of code, making it easier to work with, especially those who are new to the codebase.
 
-## Writing Composable, Extensible and Testable Functions
+# Writing Composable, Extensible and Testable Functions
 
 In all cases. it is best to write lots of small functions, rather than large functions or classes. This allows us to easily create test cases for each function. These functions can then be overridden and extended by projects to enable easy modifications to the base functionality. The functional paradigm also enables a data-oriented approach.
 
@@ -72,7 +72,7 @@ Functions should not rely on external state where possible, such as mutating var
 
 Functions should have clear and readable names, to aid ease of understanding. It is perfectly fine for these to be verbose, the module export can have shortened names if they are unreasonably long.
 
-### Provide function-specific extensibility by introducing module exporters
+## Provide function-specific extensibility by introducing module exporters
 
 ```ts
 // CustomMathUtil.ts
@@ -94,7 +94,7 @@ export const CustomMathUtil = {
 }
 ```
 
-### Importing
+## Importing
 
 When importing, it is important not to deconstruct these modules outside of the scope they are being used in, as the references will be kept, and if they have since been overridden, there will be a mismatch in functionality.
 
@@ -119,17 +119,17 @@ function addTwo (number) {
 }
 ```
 
-### Running Tests
+## Running Tests
 
 To run all the unit & integration tests across the entire monorepo, use `npm run test` in the root folder. To run 
 
 Individual tests can be run by navigating to the package the specific test is running in (such as `cd packages/engine`) and running `npm run test -- --grep describeHookLabel` where 'describeHookLabel' is the label of a describe hook in a specific test file.
 
-### Writing tests
+## Writing tests
 
 The goal with testing to is to provide a variety of input states to a function, and test that a variety of output states are as expected. We define 3 types of tests.
 
-#### Unit tests
+### Unit tests
 These test individual pieces of functionality, such as isolated functions. Examples of some well-written unit tests can be found [here](https://github.com/XRFoundation/XREngine/tree/dev/packages/engine/src/networking/functions/NetworkActionReceptors.test.ts) and [here](https://github.com/XRFoundation/XREngine/tree/dev/packages/engine/src/networking/serialization/DataWriter.test.ts)
 
 All global state (such as Engine.userId) must be reset before and after as to not affect the tests. This will soon be refactored to not be an issue.
@@ -165,11 +165,11 @@ describe('CustomMathUtil', () => {
 })
 ```
 
-#### Integration tests
+### Integration tests
 
-#### End to End tests
+### End to End tests
 
-## Example
+# Example
 
 [user.class.ts](https://github.com/XRFoundation/XREngine/tree/dev/packages/server-core/src/user/user/user.class.ts)
 
