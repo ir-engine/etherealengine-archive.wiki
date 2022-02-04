@@ -129,6 +129,9 @@ All global state (such as Engine.userId) must be reset before and after as to no
 An example of the styling for writing tests can be found below. It is important to respect the gap lines as to ensure readable code.
 
 ```ts
+import assert from 'assert'
+import { CustomMathUtil } from './CustomMathUtil'
+
 describe('CustomMathUtil', () => {
 
   describe('addOne', () => {
@@ -136,7 +139,7 @@ describe('CustomMathUtil', () => {
     // first test case
     it('should add one', () => {
 
-      const result = addOne(1)
+      const result = CustomMathUtil.addOne(1)
       assert.equal(result, 2)
 
     })
@@ -144,7 +147,7 @@ describe('CustomMathUtil', () => {
     // second test case
     it('should return NaN to non-number', () => {
 
-      const result = addOne(undefined!)
+      const result = CustomMathUtil.addOne(undefined!)
       assert.equal(result, NaN)
 
     })
