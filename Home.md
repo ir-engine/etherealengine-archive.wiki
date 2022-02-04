@@ -1,3 +1,7 @@
-Welcome to the XREngine wiki!
+XR Foundation believes that participating in the metaverse should be as easy and natural as making a website. Our main focus is XR Engine, which includes 3D multiplayer worlds with voice, video, avatars, portals, blockchain-backed marketplace, trade, inventory and payments, everything you need to get started and build from there. All of our code is free, open source and licensed to be changed or modified in any way, for any reason. It’s important to us that the people who use our technology can own their own future and modify the code however they see fit. The teams building their apps on our technology can count on us to keep pushing the tech forward, but they can fork and go their own way if they ever disagree with our direction. All of our tech is available on GitHub, and we welcome contributions to the code from anyone.
 
-Start here: https://github.com/XRFoundation/XREngine/wiki/Installation
+Many people are skeptical of the Metaverse’s value proposition. Why are we doing all of this, is it a distraction from what really matters, are we speeding up the climate crisis as a result? These are incredibly valid questions.
+
+Every one of us wants to live in a world where we are safe and where we feel good about the outlook for future generations, and if there were direct and immediate ways to act, a lot more people would get involved. We’re really just trying to get the ball rolling and make space for economics that incentivize everyone to act out of collective interest. It’s a better business model. 
+
+To join us on this journey, start here: https://github.com/XRFoundation/XREngine/wiki/Installation
