@@ -171,6 +171,8 @@ describe('CustomMathUtil', () => {
 
 # Example
 
+With all that said, here is an example of a big need we currently have, which is breaking all our big convoluted functions into smaller ones, that can easily be tested.
+
 [user.class.ts](https://github.com/XRFoundation/XREngine/tree/dev/packages/server-core/src/user/user/user.class.ts)
 
 ```ts
