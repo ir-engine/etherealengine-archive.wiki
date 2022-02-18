@@ -9,5 +9,5 @@ Issue QA
 - mark PR as done
 - reviewer does manual QA locally & code review
 - code gets merged to dev branch
-- reviewer does manual QA in dev deployment
+- multiple reviewers do manual QA in dev deployment
 
