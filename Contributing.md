@@ -10,4 +10,5 @@ Issue QA
 - reviewer does manual QA locally & code review
 - code gets merged to dev branch
 - multiple reviewers do manual QA in dev deployment
+- mark issue as done
 
