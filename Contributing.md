@@ -1,5 +1,6 @@
 ## Feature Workflow
-- epics describe the 'why' of a feature
+- an initiative is an entire category of feature, such as `"AR Support"`
+- epics describe the various parts of an initiative 'why' of a feature
 - this begins as a collection of checkmark dot points describing all the 'what' of the feature
 - these dot points then can be clicked to made into their own issues (called 'stories')
   - there should be no more than 8 stories per epic
