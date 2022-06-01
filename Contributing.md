@@ -1,3 +1,15 @@
+## Feature Workflow
+- epics describe the 'why' of a feature 
+- this begins as a collection of checkmark dot points describing all the 'what' of the feature
+- these dot points then can be clicked to made into their own issues (called 'stories')
+- each issue will have included all relevant details, including time estimate, test cases and broken down into checkmarks that describe the 'how'
+
+## Bug Reporting
+- submit bug report with bug report issue template
+- add to sprint board, 'To Do' as high priority, 'Next Sprint' as medium priority, 'Future' as low priority
+- post the issue link into the bug-reports channel on discord
+
+
 ## PR QA
 - mark PR as done
 - reviewer does manual QA locally & code review
