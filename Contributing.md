@@ -1,7 +1,8 @@
 ## Feature Workflow
-- epics describe the 'why' of a feature 
+- epics describe the 'why' of a feature
 - this begins as a collection of checkmark dot points describing all the 'what' of the feature
 - these dot points then can be clicked to made into their own issues (called 'stories')
+  - there should be no more than 8 stories per epic
 - each issue will have included all relevant details, including time estimate, test cases and broken down into checkmarks that describe the 'how'
 
 ## Bug Reporting
