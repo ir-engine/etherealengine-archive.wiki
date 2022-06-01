@@ -11,6 +11,7 @@
     - 8 to four days
   - no sub-task should take more than 4 days. if a task does take more than 4 days, it should be broken down into smaller parts. this is to ensure a sub-task and review/QA can be completed in a single working week
   - each time a sub-task is completed, tick the checkmark and post the progress in the #team-dev-updates discord channel including any difficulties or notes
+- at the end of a sprint, a sprint review is conducted in which a form will be filled out by each engineer to improve future estimates and processes
 
 ## Bug Reporting
 - submit bug report with bug report issue template
