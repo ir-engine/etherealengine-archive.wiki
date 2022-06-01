@@ -13,6 +13,8 @@
   - each time a sub-task is completed, tick the checkmark and post the progress in the #team-dev-updates discord channel including any difficulties or notes
 - at the end of a sprint, a sprint review is conducted in which a form will be filled out by each engineer to improve future estimates and processes
 
+![epics-vs-stories-agile-development](https://user-images.githubusercontent.com/10372036/171516675-7a0bb1d6-683d-4ce9-8df6-f09121ded8c3.png)
+
 ## Bug Reporting
 - submit bug report with bug report issue template
 - add to sprint board, 'To Do' as high priority, 'Next Sprint' as medium priority, 'Future' as low priority
