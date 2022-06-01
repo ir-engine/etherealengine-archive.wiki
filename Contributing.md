@@ -4,6 +4,13 @@
 - these dot points then can be clicked to made into their own issues (called 'stories')
   - there should be no more than 8 stories per epic
 - each issue will have included all relevant details, including time estimate, test cases and broken down into checkmarks that describe the 'how'
+  - all sub-tasks have a time estimate included:
+    - 1 equates to a half day
+    - 2 to a whole day
+    - 4 to two days
+    - 8 to four days
+  - no sub-task should take more than 4 days. if a task does take more than 4 days, it should be broken down into smaller parts. this is to ensure a sub-task and review/QA can be completed in a single working week
+  - each time a sub-task is completed, tick the checkmark and post the progress in the #team-dev-updates discord channel including any difficulties or notes
 
 ## Bug Reporting
 - submit bug report with bug report issue template
