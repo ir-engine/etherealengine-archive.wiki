@@ -1,8 +1,8 @@
 ## Feature Workflow
-- an **initiative** is an entire category of feature, such as `"AR Support"`
-- **epics** describe the various parts and the an initiative and describes the 'why' of the feature
+- an `initiative` is an entire category of feature, such as "AR Support"
+- `epics` describe the various parts and the an initiative and describes the 'why' of the feature
 - this begins as a collection of checkmark dot points describing all the 'what' of the feature
-- these dot points then can be clicked to made into their own issues (called **stories**)
+- these dot points then can be clicked to made into their own issues (called `stories`)
   - there should be no more than 8 stories per epic
 - each issue will have included all relevant details, including time estimate, test cases and broken down into checkmarks that describe the 'how'
   - all sub-tasks have a time estimate included:
