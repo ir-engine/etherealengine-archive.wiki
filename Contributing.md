@@ -20,6 +20,7 @@
 - submit bug report with bug report issue template
 - add to sprint board, 'To Do' as high priority, 'Next Sprint' as medium priority, 'Future' as low priority
 - post the issue link into the bug-reports channel on discord
+- Stewards assign issue to a contributor with time estimate points tag
 
 
 ## PR QA
