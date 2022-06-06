@@ -6,8 +6,8 @@
 
 ### Pull Request Process
 - push changes to a branch or fork, and make a **DRAFT PR**
-- once an XRFoundation core contributor has signed off on the PR, they will give you a list of engineers to request reviews from 
-- mark PR as done
+- once an XRFoundation core contributor has signed off on the PR, reviewers will be assigned
+- once reviewers have been assigned, mark PR as done
 - reviewer does manual QA locally & code review
 - code gets merged to dev branch
 - multiple reviewers do manual QA in dev deployment
