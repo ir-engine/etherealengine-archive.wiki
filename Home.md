@@ -1,1 +1,1 @@
-To join us on this journey, start here: https://github.com/XRFoundation/XREngine#install
+To join us on this journey, start here: https://github.com/XRFoundation/XREngine#advanced-development-install
