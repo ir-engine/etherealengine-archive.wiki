@@ -169,6 +169,66 @@ describe('CustomMathUtil', () => {
 
 ### End to End tests
 
+# Hyperflux Service File Format Standard
+
+```ts
+import { matches } from '@xrengine/engine/src/common/functions/MatchesUtils'
+import { defineAction, defineState, dispatchAction, getState, useState } from '@xrengine/hyperflux'
+
+export const ExampleState = defineState({
+  name: 'ExampleState',
+  initial: () => ({
+    counter: 0
+  })
+})
+
+export const ExampleServiceReceptor = (action) => {
+  getState(ExampleState).batch((s) => {
+    matches(action)
+      .when(ExampleAction.incrementCounter.matches, (action) => {
+        return s.merge({
+          counter: s.counter.value + 1
+        })
+      })
+      .when(ExampleAction.setCounter.matches, (action) => {
+        return s.merge({
+          counter: action.value
+        })
+      })
+      .when(ExampleAction.resetCounter.matches, (action) => {
+        return s.merge({
+          counter: 0
+        })
+      })
+  })
+}
+
+export const accessExampleState = () => getState(ExampleState)
+
+export const useExampleState = () => useState(accessExampleState())
+
+export const ExampleService = {
+  incrementCounterPeriodically: async (period = 1000) => {
+    setInterval(() => {
+      dispatchAction(ExampleAction.incrementCounter())
+    }, period)
+  }
+}
+
+export class ExampleAction {
+  static incrementCounter = defineAction({
+    type: 'example.INCREMENT_COUNTER'
+  })
+  static setCounter = defineAction({
+    type: 'example.SET_COUNTER',
+    value: matches.number
+  })
+  static resetCounter = defineAction({
+    type: 'example.RESET_COUNTER'
+  })
+}
+```
+
 # Example
 
 With all that said, here is an example of a big need we currently have, which is breaking all our big convoluted functions into smaller ones, that can easily be tested.
