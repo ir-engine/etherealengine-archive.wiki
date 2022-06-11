@@ -1,5 +1,7 @@
 ## Submitting a PR
 
+All steps mentioned are mandatory unless specified otherwise.
+
 ### Testing
 - install the [XREngine-development-test-suite](https://github.com/XRFoundation/XREngine-development-test-suite) project
 - ensure all tests pass with `npm run check`. this will run the following, each can be run individuall if they fail:
