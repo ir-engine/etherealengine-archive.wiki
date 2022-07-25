@@ -59,96 +59,94 @@ Blender Draco compression Supported for poly/vert.
 
 * Trimeshes.
 
-    To add these simply create a mesh and triangulate it. It's not mandatory that the trimesh needs to be a closed mesh. Apply scale and rotation. Check the normals direction, must point out on the collider direction. Needs to be below 255 vertices. Decimate if needed. Do not add a material to the collision object. Set custom properties to type = trimesh.
+    To add these simply create a mesh and triangulate it. It's not mandatory that the trimesh needs to be a closed mesh. Apply scale and rotation. Check the normals direction, must point out on the collider direction. Needs to be below 255 vertices. Decimate if needed. Do not add a material to the collision object. Set custom properties to type = TriMesh.
 
 
 Group colliders by similarity (ie: environment, objects, boxes, trimshes, ect..) and parent them to an appropriately named empty,
 
-The group node must have Custom Properties set to xrengine.collider.bodyType = 0 and xrengine.entity = can be named anything
+The group node must have Custom Properties set to xrengine.collider.bodyType = Static and xrengine.entity = can be named anything
 
-The children nodes act as shapes of the body, and do not need the xrengine.collider prefix, but must have the type property set to one of box, ground, sphere, capsule, convex, trimesh
+The children nodes act as shapes of the body, and do not need the xrengine.collider prefix, but must have the type property set to one of:
+```ts
+enum ShapeType {
+    Ball = 0,
+    Cuboid = 1,
+    Capsule = 2,
+    Segment = 3,
+    Polyline = 4,
+    Triangle = 5,
+    TriMesh = 6,
+    HeightField = 7,
+    ConvexPolyhedron = 9,
+    Cylinder = 10,
+    Cone = 11,
+    RoundCuboid = 12,
+    RoundTriangle = 13,
+    RoundCylinder = 14,
+    RoundCone = 15,
+    RoundConvexPolyhedron = 16
+}
+```
 
 For each shape object, there are additional optional properties:
 
-bodyType: number: 0 (static), 1 (dynamic) - (default = 0)
+bodyType: number: ([see more](https://rapier.rs/docs/user_guides/javascript/rigid_bodies))
+- 0 or 'Dynamic' for dynamic
+- 1 or 'Fixed' for fixed (default)
 
-isTrigger: boolean (default = false)
+isTrigger: boolean (default = false) ([see more](https://rapier.rs/docs/user_guides/javascript/colliders/#collider-type))
 
-staticFriction: number (default =0)
+friction: number(default = 0) ([see more](https://rapier.rs/docs/user_guides/javascript/colliders/#friction))
 
-dynamicFriction: number(default = 0)
-
-restitution: number(default = 0)
+restitution: number(default = 0) ([see more](https://rapier.rs/docs/user_guides/javascript/colliders/#restitution))
 
 collisionLayer: number (default = 19)
 
 collisionMask: number(default = 1)
 
-contactOffset: number (default = 0)
-
-restOffset: number (default = 0)
+activeCollisionTypes: number ([see more](https://rapier.rs/docs/user_guides/javascript/colliders/#active-collision-types))
 
 Any box or capsule shaped colliders used to only block the player should be instead type = obstacle. If made an obstacle, optional properties do not apply.
 
 **To assign properties to parent object of the type:**
-
-_import bpy_
-
-_objs = bpy.context.view_layer.objects.selected_
-
-_for obj in objs:_
-
-_obj[“xrengine.collider.bodyType”] = 0_
-
-_obj[“xrengine.entity”] = “chooseaname”_
+```py
+import bpy
+objs = bpy.context.view_layer.objects.selected
+for obj in objs:
+obj[“xrengine.collider.bodyType”] = 0
+obj[“xrengine.entity”] = “chooseaname”
+```
 
 **To assign properties to each of the childs:**
 
-_import bpy_
-
-_objs = bpy.context.view_layer.objects.selected_
-
-_for obj in objs:_
-
-_obj[“type”] = “_box or ground or sphere or capsule or convex or trimesh”
-
-The 2 most used are box, obstacle and trimesh.
+```py
+import bpy
+objs = bpy.context.view_layer.objects.selected
+for obj in objs:
+obj["type"] = "Cuboid"
+```
 
 **Replaces all selected object's custom properties tags and replace it with the active object's custom properties:**
 
-_import bpy_
+```py
+import bpy
+ob_sel = bpy.context.selected_editable_objects
+ob_act = bpy.context.object
+props = ob_act.keys()
+print(props)
 
-_ob_sel = bpy.context.selected_editable_objects_
+for ob in ob_sel:
+    if ob == ob_act:
+        Continue
 
-_ob_act = bpy.context.object_
+    for key, value in ob.items():
+        print('removed', key, value)
+        del ob[key]
 
-_props = ob_act.keys()_
-
-_print(props)_
-
-_for ob in ob_sel:_
-
-_if ob == ob_act:_
-
-
-    _Continue_
-
-_for key, value in ob.items():_
-
-
-    _print('removed', key, value)_
-
-
-    _del ob[key]_
-
-_for p in props:_
-
-
-    _print('set', p, ob_act[p])_
-
-
-    _ob[p] = ob_act[p]_
-
+    for p in props:
+        print('set', p, ob_act[p])
+        ob[p] = ob_act[p]
+```
  - adjusted the mixing of the rotation position and the scale of the Model + parameters of the editor. For all colliders, and types of creation.
 
  - set up spawn points to work on the server and change not transform, but capsula.body. Without transforming packets, the client character will appear at x0 y0 z0. The server corrects it to spawn point .
@@ -165,6 +163,37 @@ Always export colliders with the rest of the meshes.
 
 Using _xrengine.entity_ on the root collection allows the editor node entity to have the components and loaders specified in custom properties applied instead of creating a new entity \
 
+### Migrate from PhysX to Rapier
+
+Minor changes are needed to migrate from the PhysX implementation to Rapier. at this time, the `realitypack` prefix has also been deprecated.
+
+```py
+import bpy
+objs = bpy.context.view_layer.objects.selected
+for obj in objs:
+  if "type" in obj:
+    if obj["type"] == "box":
+      obj["type"] = "Cuboid"
+    if obj["type"] == "trimesh":
+      obj["type"] = "TriMesh"
+    if obj["type"] == "obstacle":
+      obj["type"] = "Cuboid"
+  if "bodyType" in obj:
+    if obj["bodyType"] == "0":
+      obj["bodyType"] = "Fixed"
+    if obj["bodyType"] == "1":
+      obj["bodyType"] = "Dynamic"
+  if "realitypack.entity" in obj:
+    obj["xrengine.entity"] = obj["realitypack.entity"]
+    del obj["realitypack.entity"]
+  if "realitypack.collider.bodyType" in obj:
+    obj["xrengine.collider.bodyType"] = obj["realitypack.collider.bodyType"]
+    del obj["realitypack.collider.bodyType"]
+    if obj["xrengine.collider.bodyType"] == "0":
+      obj["xrengine.collider.bodyType"] = "Fixed"
+    if obj["xrengine.collider.bodyType"] == "1":
+      obj["xrengine.collider.bodyType"] = "Dynamic"
+```
 
 **_We need the code to remove all properties for a selection of objects._**
 
