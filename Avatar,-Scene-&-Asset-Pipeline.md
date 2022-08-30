@@ -52,21 +52,11 @@ Blender Draco compression Supported for poly/vert.
 
 ![image2](https://user-images.githubusercontent.com/10372036/153738737-ef9efafe-0fc0-4e8c-a4a8-8001a34fd5ee.jpg)
 
-   
-* Box colliders.
-
-    To add these add a cube, move, rotate and scale the cube in object mode. Do not add a material to the collision object. Do not move the vertex of the cube in edit mode. Set custom properties to type = box. Don’t use type=obstacle unless you have express authorization from the engineers.
-
-* Trimeshes.
-
-    To add these simply create a mesh and triangulate it. It's not mandatory that the trimesh needs to be a closed mesh. Apply scale and rotation. Check the normals direction, must point out on the collider direction. Needs to be below 255 vertices. Decimate if needed. Do not add a material to the collision object. Set custom properties to type = TriMesh.
-
-
 Group colliders by similarity (ie: environment, objects, boxes, trimshes, ect..) and parent them to an appropriately named empty,
 
-The group node must have Custom Properties set to xrengine.collider.bodyType = Static and xrengine.entity = can be named anything
+The group node must have Custom Properties set to `xrengine.collider.bodyType: Fixed` and `xrengine.entity` can be named anything
 
-The children nodes act as shapes of the body, and do not need the xrengine.collider prefix, but must have the type property set to one of:
+The children nodes act as shapes of the body, and do not need the xrengine.collider prefix, but must have the `type` property set to one of:
 ```ts
 enum ShapeType {
     Ball = 0,
