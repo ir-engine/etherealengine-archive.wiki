@@ -1,2 +1,2 @@
-* [General documentation](https://xrfoundation.github.io/xrengine-docs/docs)
-* [Auto-generated (tsdoc) API reference](https://xrfoundation.github.io/xrengine-docs/docs/generated/common/)
+* [General documentation](https://etherealengine.github.io/etherealengine-docs/docs)
+* [Auto-generated (tsdoc) API reference](https://etherealengine.github.io/etherealengine-docs/docs/generated/common/)
