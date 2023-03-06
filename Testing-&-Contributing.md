@@ -3,7 +3,7 @@
 All steps mentioned are mandatory unless specified otherwise.
 
 ### Testing
-- install the [XREngine-development-test-suite](https://github.com/XRFoundation/XREngine-development-test-suite) project
+- install the [ee-development-test-suite](https://github.com/etherealengine/ee-development-test-suite) project
 - ensure all tests pass with `npm run check`. this will run the following, each can be run individuall if they fail:
   - `npm run lint` - checks for formatting errors
   - `npm run check-errors` - checks for typescript errors
