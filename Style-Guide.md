@@ -130,7 +130,7 @@ Individual tests can be run by navigating to the package the specific test is ru
 The goal with testing to is to provide a variety of input states to a function, and test that a variety of output states are as expected. We define 3 types of tests.
 
 ### Unit tests
-These test individual pieces of functionality, such as isolated functions. Examples of some well-written unit tests can be found [here](https://github.com/XRFoundation/XREngine/tree/dev/packages/engine/src/networking/functions/NetworkActionReceptors.test.ts) and [here](https://github.com/XRFoundation/XREngine/tree/dev/packages/engine/src/networking/serialization/DataWriter.test.ts)
+These test individual pieces of functionality, such as isolated functions. Examples of some well-written unit tests can be found [here](https://github.com/etherealengine/etherealengine/tree/dev/packages/engine/src/networking/functions/NetworkActionReceptors.test.ts) and [here](https://github.com/etherealengine/etherealengine/tree/dev/packages/engine/src/networking/serialization/DataWriter.test.ts)
 
 All global state (such as Engine.userId) must be reset before and after as to not affect the tests. This will soon be refactored to not be an issue.
 
@@ -172,8 +172,8 @@ describe('CustomMathUtil', () => {
 # Hyperflux Service File Format Standard
 
 ```ts
-import { matches } from '@xrengine/engine/src/common/functions/MatchesUtils'
-import { defineAction, defineState, dispatchAction, getState, useState } from '@xrengine/hyperflux'
+import { matches } from '@etherealengine/engine/src/common/functions/MatchesUtils'
+import { defineAction, defineState, dispatchAction, getState, useState } from '@etherealengine/hyperflux'
 
 export const ExampleState = defineState({
   name: 'ExampleState',
@@ -233,7 +233,7 @@ export class ExampleAction {
 
 With all that said, here is an example of a big need we currently have, which is breaking all our big convoluted functions into smaller ones, that can easily be tested.
 
-[user.class.ts](https://github.com/XRFoundation/XREngine/tree/dev/packages/server-core/src/user/user/user.class.ts)
+[user.class.ts](https://github.com/etherealengine/etherealengine/tree/dev/packages/server-core/src/user/user/user.class.ts)
 
 ```ts
 export class User extends Service {
