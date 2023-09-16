@@ -5,7 +5,6 @@ Current Initiatives
 - [XRUI Toolkit](https://github.com/EtherealEngine/etherealengine/issues/6182)
 - [Social System](https://github.com/EtherealEngine/etherealengine/issues/5927)
 - [Motion Capture with IK Driven VRM Avatars](https://github.com/EtherealEngine/etherealengine/issues/5644)
-- []()
 
 Future Initiatives
 - [WebGPU ECS Renderer](https://github.com/EtherealEngine/etherealengine/issues/5489)
@@ -13,5 +12,3 @@ Future Initiatives
 - [Persistent Worlds](https://github.com/EtherealEngine/etherealengine/issues/6284)
 - [Dynamic Server Stitching](https://github.com/EtherealEngine/etherealengine/issues/6329)
 - [Advanced AR Support](https://github.com/EtherealEngine/etherealengine/issues/6282)
-
-To join us on this journey, start here: https://github.com/etherealengine/etherealengine#advanced-development-install
